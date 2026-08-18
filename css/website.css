@@ -16,7 +16,7 @@
   margin: auto;
 }
 .web-container {
-  width: 80%;
+  width: 85%;
   height: 500px;
   margin: auto;
 }
@@ -50,14 +50,18 @@
   opacity: 0.4;
   transition: 1s;
 }
+.web-cards .card:hover{
+  width: 31%;
+  height:300px ;
+  transition: 2s;
+}
 .web-cards .card .web-icon {
   font-size: 30px;
   color:darkseagreen;
   margin: 10px;
 }
 .web-cards .card .web-card-title {
-  font-size: 30px;
-  
+  font-size: 30px; 
   margin: 10px;
   text-transform: capitalize;
 }
@@ -144,10 +148,18 @@
     text-transform: uppercase;
     margin-bottom: 10px;
 }
+.feature-card:hover .feature-card-content h3{
+  font-size: 30px;
+  transition: 1s;
+}
 .feature-card-content p{
     font-size: 20px;
     color: #f6f6f6;
     margin-bottom: 10px;
+}
+.feature-card:hover .feature-card-content p{
+  font-size: 24px;
+  transition: 1s;
 }
 .feature-card-content .feature-card-icons{
     font-size: 28px;
@@ -164,5 +176,11 @@
   margin: 10px;
   padding: 5px;
   border-radius: 10px;
-
+}
+.fcard-icon:hover{
+  width: 60px;
+  height: 60px;
+  background-color: #3d5a40;
+  color: #f6f6f6;
+  transition: 1s;
 }

@@ -32,6 +32,10 @@
   margin-top: 100px;
   text-align: center;
 }
+.bground-icons-content .card-icon:hover i{
+  font-size: 40px;
+  transition: 1s;
+}
 .card-icon i {
   font-size: 30px;
   margin-bottom: 20px;
@@ -85,9 +89,12 @@
 }
 .pricing-card .pricing-text1 {
   margin-bottom: 20px;
+  font-size: 25px;
 }
 .pricing-card:hover .pricing-text1 {
-  color: darkseagreen
+  color: darkseagreen;
+  font-size: 28px;
+  transition: 1s;
 }
 .pricing-card .pricing-circle {
   width: 120px;
@@ -98,6 +105,10 @@
   margin: auto;
   padding-top: 20px;
 }
+.pricing-card:hover .pricing-circle{
+  color:#7d9870 ;
+  transition:1s ;
+}
 .pricing-card .pricing-circle .pricing-circle-title {
   font-size: 40px;
 }
@@ -105,13 +116,28 @@
   padding: 20px;
   line-height: 50px;
 }
+.pricing-card .pricing-features .pricing-features-text{
+  font-size: 20px;
+}
+.pricing-card:hover .pricing-features .pricing-features-text{
+  font-size: 25px;
+  transition: 1s;
+   color: darkseagreen;
+}
 .pricing-card .pricing-btn {
   width: 250px;
   padding: 15px;
   border: #7d9870 solid 2px;
+  color: #7d9870;
   border-radius: 20px;
   font-size: 18px;
+  font-weight: bold;
+  font-style: italic;
   text-transform: capitalize;
+}
+.pricing-card:hover .pricing-btn{
+  font-size: 20px;
+  transition: 1s;
 }
 /* ///////////////////////////////////////////////////// */
 /* opinions style */
@@ -155,6 +181,10 @@
 .opinion-card .info img {
   border-radius: 50%;
   margin-right: 20px;
+}
+.opinion-card .info img:hover{
+  width:20%;
+  transition: 1s;
 }
 .opinion-card .info .info-text {
   display: inline-block;

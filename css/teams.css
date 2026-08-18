@@ -187,8 +187,13 @@
   padding: 30px;
   background-color: #f8f6f0;
 }
-.footer-card .footer-img img{
-    border-radius: 10px;
+.footer-card .footer-img img {
+  border-radius: 10px;
+}
+.footer-card .footer-img img:hover {
+  width: 350px;
+  height: 250px;
+  transition: 1s;
 }
 .footer-card .footer-icons {
   margin: 40px 0;
@@ -196,7 +201,7 @@
 .footer-card .footer-icons i {
   padding: 20px;
   margin-right: 10px;
-  font-size: 30px;
+  font-size: 25px;
   border: #3d5a40 solid 2px;
   border-style: none;
   border-radius: 50%;
@@ -206,8 +211,9 @@
 }
 .footer-card .footer-icons i:hover {
   opacity: 1;
+  font-size: 30px;
+  transition: 1s;
 }
 .footer-card .footer-text p {
   color: #7d9870;
-
 }

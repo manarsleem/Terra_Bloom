@@ -21,6 +21,10 @@
   margin: 0 20px;
   font-size: 35px;
 }
+.logo .leaf-icon:hover{
+  font-size: 40px;
+  transition: 1s;
+}
 .logo .search {
   position: relative;
   width: 280px;
@@ -28,12 +32,19 @@
   border-radius: 20px;
   border: none;
 }
+.logo .search:hover{
+  width: 300px;
+  transition: 1s;
+}
 .logo .search .search-icon {
   position: absolute;
   left: 20px;
   top: 50%;
   transform: translateY(-50%);
   font-size: 18px;
+}
+.logo .search:hover .search-icon{
+  font-size: 20px;
 }
 .logo .search:focus {
   outline: none;
