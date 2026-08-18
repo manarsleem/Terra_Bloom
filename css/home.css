@@ -191,5 +191,8 @@
   color: #3d5a40;
 }
 .home-content .btn:hover {
+  padding: 20px 35px;
+  font-size:22px ;
   opacity: 0.4;
+  transition: 1s;
 }

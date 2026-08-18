@@ -191,8 +191,8 @@
   border-radius: 10px;
 }
 .footer-card .footer-img img:hover {
-  width: 350px;
-  height: 250px;
+  width: 320px;
+  height: 220px;
   transition: 1s;
 }
 .footer-card .footer-icons {
@@ -211,7 +211,7 @@
 }
 .footer-card .footer-icons i:hover {
   opacity: 1;
-  font-size: 30px;
+  font-size: 28px;
   transition: 1s;
 }
 .footer-card .footer-text p {

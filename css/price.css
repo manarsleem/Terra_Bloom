@@ -120,9 +120,8 @@
   font-size: 20px;
 }
 .pricing-card:hover .pricing-features .pricing-features-text{
-  font-size: 25px;
+  color: darkseagreen;
   transition: 1s;
-   color: darkseagreen;
 }
 .pricing-card .pricing-btn {
   width: 250px;

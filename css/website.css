@@ -16,7 +16,7 @@
   margin: auto;
 }
 .web-container {
-  width: 85%;
+  width: 80%;
   height: 500px;
   margin: auto;
 }
@@ -49,11 +49,6 @@
   height: 100%;
   opacity: 0.4;
   transition: 1s;
-}
-.web-cards .card:hover{
-  width: 31%;
-  height:300px ;
-  transition: 2s;
 }
 .web-cards .card .web-icon {
   font-size: 30px;
